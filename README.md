@@ -34,14 +34,6 @@ The built-in updater downloads standard Bludit releases. Installing one can over
 
 The original `bl-*` paths, plugin interfaces, language keys, version identifiers and authorship credits remain in place for compatibility.
 
-## Upstream resources
-
-- [Bludit documentation](https://docs.bludit.com)
-- [Plugin directory](https://plugins.bludit.com)
-- [Theme directory](https://themes.bludit.com)
-- [Bludit source](https://github.com/bludit/bludit)
-- [Upstream security policy](SECURITY.md)
-
 ## Reverse proxies
 
 > **Note — running behind Cloudflare, nginx, Apache or another reverse proxy:** Kang CMS reads the client IP from `REMOTE_ADDR` only. Proxy headers like `X-Forwarded-For` or `CF-Connecting-IP` are **not** trusted at the PHP layer because any client can forge them. If your site sits behind a reverse proxy, configure the webserver to rewrite `REMOTE_ADDR` to the real client IP before PHP sees it — otherwise the login brute-force blocklist will block the proxy itself (locking out every visitor after enough failed logins) and visitor statistics will count all traffic as a single visitor.
